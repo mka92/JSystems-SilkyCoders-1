@@ -1,4 +1,4 @@
-package com.silkycoders1.jsystemssilkycodders1.api.reuqest;
+package com.silkycoders1.jsystemssilkycodders1.api.request;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import java.util.List;
